@@ -1,0 +1,25 @@
+cookie:
+  expiry_days: 30
+  key: some_signature_key
+  name: mis_cookie
+credentials:
+  usernames:
+    admin:
+      email: admin@example.com
+      name: Admin User
+      password: $2b$12$Zhnjltzeaido4U7bYpGuuuul4ewm1hJUp9QH.su/kgko.hJDVbLpW
+    test12:
+      email: test@gmail.com
+      first_name: test
+      last_name: Tester
+      logged_in: false
+      password: $2b$12$7HnYAcuggKGMSfcktnIDDOKQHrzXTIdRUIhD3BMp9IHeW5b2QPDx.
+      password_hint: T1
+      roles: null
+    user1:
+      email: user1@example.com
+      name: John Doe
+      password: $2b$12$KIXqF5rGmj8p5Y5Y5Y5Y5eO5Y5Y5Y5Y5Y5Y5Y5Y5Y5Y5Y5Y5Y5Y5Y
+preauthorized:
+  emails:
+  - admin@example.com
